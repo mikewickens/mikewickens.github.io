@@ -52,6 +52,8 @@
 .theme-modern-dom    {--accent:#d9ad57;--accent-2:#4fc3e8}
 .theme-mini-circuit  {--accent:#f5b62e;--accent-2:#3d7bff}
 .theme-house-rhythm  {--accent:#ff4fb0;--accent-2:#2dffc4}
+.theme-worm-tunnel   {--accent:#d3ff37;--accent-2:#34d6e8}
+.theme-worm-tunnel .btn-primary{color:var(--accent-ink)} /* lime and cyan are too light for white button text */
 .theme-cat-escape    {--accent:#ff9f2e;--accent-2:#3b82f6}
 
 /* ---- reset ---- */
