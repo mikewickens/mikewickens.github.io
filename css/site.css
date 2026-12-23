@@ -54,6 +54,8 @@
 .theme-house-rhythm  {--accent:#ff4fb0;--accent-2:#2dffc4}
 .theme-worm-tunnel   {--accent:#d3ff37;--accent-2:#34d6e8}
 .theme-worm-tunnel .btn-primary{color:var(--accent-ink)} /* lime and cyan are too light for white button text */
+.theme-crooked-carnival {--accent:#ffc83d;--accent-2:#e2574c}
+.theme-crooked-carnival .btn-primary{color:var(--accent-ink)} /* gold is too light for white button text */
 .theme-cat-escape    {--accent:#ff9f2e;--accent-2:#3b82f6}
 
 /* ---- reset ---- */
@@ -612,3 +614,15 @@ strong,b{color:var(--text);font-weight:600}
 @media (min-width:700px){.press-art .wide{grid-column:span 2}}
 /* Meta Quest keys (29 characters) on the House Rhythm giveaway */
 .gw-code.is-long{font-size:clamp(.8rem,3.2vw,1.15rem);letter-spacing:.04em;word-break:normal;overflow-wrap:anywhere}
+
+/* ==========================================================================
+   The Crooked Carnival: the painted gate shows behind the logo
+   ========================================================================== */
+.theme-crooked-carnival .hero-bg{opacity:.85;background-position:center 60%}
+.theme-crooked-carnival .hero::before{background:
+  linear-gradient(90deg,rgba(8,10,16,.94) 0%,rgba(8,10,16,.82) 42%,rgba(8,10,16,.18) 74%,rgba(8,10,16,.1) 100%),
+  linear-gradient(0deg,rgba(8,10,16,.9) 0%,transparent 30%)}
+@media (max-width:900px){
+  .theme-crooked-carnival .hero-bg{background-position:center top;background-size:auto 420px;background-repeat:no-repeat}
+  .theme-crooked-carnival .hero::before{background:linear-gradient(180deg,rgba(8,10,16,.1) 0,rgba(8,10,16,.55) 260px,rgb(8,10,16) 415px)}
+}
